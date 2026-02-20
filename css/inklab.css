@@ -1,0 +1,202 @@
+@charset "utf-8";
+
+
+/*-------------------------------------------------------------------------*/
+.top_content{
+    background-image: url("../img/inklab/top.jpg");
+    background-attachment: fixed;
+}
+/*-------------------------------------------------------------------------*/
+.inklab_info{
+    padding: 6%;
+    color: #000000;
+    background-color: #f4f1ec;
+    text-align: center;
+}
+.inklab_info p{
+    padding-top: 2%;
+    line-height: 22px;
+}
+/*-------------------------------------------------------------------------*/
+.inklab_nav{
+    padding-top: 5%;
+    color: #000000;
+    text-align: center;
+}
+.inklab_nav p{
+    
+    font-size: 18px;
+    font-weight: 600;
+}
+.step_nav{
+    width: 50%;
+    display: flex;
+    padding: 3%;
+    margin: 0 auto;
+    justify-content: space-between;
+}
+.step_nav li{
+    width: 20%;
+    margin-left: 3%;
+    padding-bottom: 3%;
+    border-bottom: 1px solid #000000;
+}
+.step_nav li:nth-child(1){margin-left: 0;}
+.step_nav a{
+    color: #000000;
+    
+}
+/*-------------------------------------------------------------------------*/
+.step{
+    width: 100%;
+    color: #000000;
+}
+article{
+    width: 90%;
+    margin: 2px auto;
+    text-align: center;
+}
+article > div{
+    width: 100%;
+}
+.step_img1, .step_img2, .step_img3{
+    padding: 2% 0;
+}
+.step_img1 img, .step_img2 img, .step_img3 img{
+    width: 100%;
+}
+/*-------------------------------------------------------------------------*/
+.step h3{
+    padding-bottom: 2%;
+    font-weight: 500;
+    font-size: 25px;
+}
+.step p{
+    padding-bottom: 2%;
+    line-height: 25px;
+}
+/*-------------------------------------------------------------------------*/
+.detail{
+    padding: 5% 0;
+    background-color: #f4f1ec;
+}
+.detail h2{
+    margin-left: 7.5%;
+    margin-bottom: 2%;
+    color: #000000;
+}
+/*-------------------------------------------------------------------------*/
+.detail_content{
+    width: 90%;
+    height: 400px;
+    display: flex;
+    justify-content: space-around;
+    margin: 0 auto;
+    overflow: hidden;
+}
+.detail_content > div{
+    width: 20%;
+    position: relative;
+}
+.detail_content > div > p{
+    padding-top: 350px;
+    padding-left: 10%;
+    font-size: 18px;
+    font-weight: 500;
+    color: #000000;
+}
+/*-------------------------------------------------------------------------*/
+.time{
+    background-image: url("../img/inklab/detail1.png");
+    background-size: cover;
+}
+.how{
+    background-image: url("../img/inklab/detail2.jpg");
+    background-size: cover;
+    background-position: 40%;
+}
+.person{
+    background-image: url("../img/inklab/detail3.png");
+    background-size: cover;
+}
+.reink{
+    background-image: url("../img/inklab/detail4.png");
+    background-size: cover;
+    background-position: 40%;
+}
+/*-------------------------------------------------------------------------*/
+.detail_content > div > div{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    background-color: rgba(0,0,0,0.8);
+    text-align: center;
+    line-height: 28px;
+    transform: translateY(-100%);
+}
+.time_hover p, .how_hover p, .person_hover p{
+    padding-top: 120px;
+}
+.reink_hover p{
+    padding-top: 160px;
+}
+.time_hover span, .how_hover span, .person_hover span, .reink_hover span{
+    font-size: 14px;
+}
+
+.time:hover > .time_hover{
+    transform: translateY(0);
+	transition: 0.5s;
+}
+.how:hover > .how_hover{
+    transform: translateY(0);
+	transition: 0.5s;
+}
+.person:hover > .person_hover{
+    transform: translateY(0);
+	transition: 0.5s;
+}
+.reink:hover > .reink_hover{
+    transform: translateY(0);
+	transition: 0.5s;
+}
+/*-------------------------------------------------------------*/
+@media screen and (min-width: 701px) and (max-width: 960px){
+	.inklab_info{padding: 8%;}
+    .inklab_nav{padding-top: 8%;}
+    .step_nav{padding: 8%;}
+    .step_img1, .step_img2, .step_img3{padding-bottom: 5%;}
+    .step p{padding-bottom: 6%;}
+    .time{background-position-y: 60%;}
+    .how{background-position-y: 70%;}
+    .person{background-position-y: 40%;}
+    .reink{background-position-y: 80%;}
+    .detail_content{width: 90%; height: auto; display: block;}
+    .detail_content > div{width: 100%; height: 200px; margin-top: 2%; overflow: hidden;}
+    .detail_content > div > p{padding-top: 150px; padding-left: 5%; font-size: 18px; font-weight: 500;}
+    .time_hover p, .how_hover p{padding-top: 40px;}
+    .person_hover p{padding-top: 30px;}
+    .reink_hover p{padding-top: 75px;}
+}
+/*-------------------------------------------------------------*/
+@media screen and (max-width: 700px){
+    .inklab_info{padding: 10%;}
+    .inklab_nav{padding-top: 10%;}
+    .step_nav{padding: 8%;}
+    .step_img1, .step_img2, .step_img3{padding-bottom: 8%;}
+    .step h3{font-size: 22px;}
+    .step p{padding-bottom: 10%; font-size: 16px;}
+    .time{background-position-y: 60%;}
+    .how{background-position-y: 70%;}
+    .person{background-position-y: 40%;}
+    .reink{background-position-y: 90%;}
+    .detail_content{width: 90%; height: auto; display: block;}
+    .detail_content > div{width: 100%; height: 200px; margin-top: 2%; overflow: hidden;}
+    .detail_content > div > p{padding-top: 150px; padding-left: 5%; font-size: 18px; font-weight: 500;}
+    .time_hover p, .how_hover p{padding-top: 40px;}
+    .person_hover p{padding-top: 30px;}
+    .reink_hover p{padding-top: 75px;}
+}
+
+
